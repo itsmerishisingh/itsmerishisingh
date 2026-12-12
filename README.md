@@ -4,7 +4,7 @@
 RISHII STUDIOS · Patna, Bihar, India · Working remotely worldwide
 
 I build websites, apps and UI/UX design for clients and global audiences.
-Services start at ₹6,999.
+Services start at ₹6,999 — final price is set based on the project's features and scope, quoted clearly before work begins.
 
 **[razy.isroot.in](https://razy.isroot.in)** · [Instagram @razyofficiall](https://www.instagram.com/razyofficiall/) — DM **"BUILD"** to start
 Email: therazyofficial.workl@gmail.com
