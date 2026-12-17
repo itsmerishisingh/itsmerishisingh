@@ -1,54 +1,61 @@
-<div align="center">
+# Rishi Singh — RAZY
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="Rishi Singh — RAZY · Full Stack Developer | Product & Brand Designer · Ranchi, Jharkhand, India" src="assets/hero-dark.svg" width="900">
-</picture>
+**Full Stack Developer | Product & Brand Designer**
+RISHII STUDIOS · Patna, Bihar, India · Working remotely worldwide
 
-**[razy.isroot.in](https://razy.isroot.in)** · [Instagram @razyofficiall](https://www.instagram.com/razyofficiall/) · [LinkedIn](https://www.linkedin.com/in/rishi-singh-ray)
+I build websites, apps and UI/UX design for clients and global audiences.
+Services start at ₹6,999 — final price is set based on the project's features and scope, quoted clearly before work begins.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
-  <img alt="About Rishi Singh — git log style" src="assets/about-dark.svg" width="900">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img alt="Tech stack — web, apps, backend, design" src="assets/stack-dark.svg" width="900">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/now-light.svg">
-  <img alt="Currently — building RAZY, learning AI apps, focus on craft and code" src="assets/now-dark.svg" width="900">
-</picture>
-
-### Languages &amp; Tools
-
-<table>
-<tr><td align="center" width="130"><img alt="HTML5" src="https://cdn.simpleicons.org/html5" width="46" height="46"><br><sub><b>HTML5</b></sub></td><td align="center" width="130"><img alt="CSS" src="https://cdn.simpleicons.org/css" width="46" height="46"><br><sub><b>CSS</b></sub></td><td align="center" width="130"><img alt="JavaScript" src="https://cdn.simpleicons.org/javascript" width="46" height="46"><br><sub><b>JavaScript</b></sub></td><td align="center" width="130"><img alt="TypeScript" src="https://cdn.simpleicons.org/typescript" width="46" height="46"><br><sub><b>TypeScript</b></sub></td><td align="center" width="130"><img alt="React" src="https://cdn.simpleicons.org/react" width="46" height="46"><br><sub><b>React</b></sub></td><td align="center" width="130"><img alt="Next.js" src="https://cdn.simpleicons.org/nextdotjs/black/white" width="46" height="46"><br><sub><b>Next.js</b></sub></td></tr>
-<tr><td align="center" width="130"><img alt="Tailwind CSS" src="https://cdn.simpleicons.org/tailwindcss" width="46" height="46"><br><sub><b>Tailwind CSS</b></sub></td><td align="center" width="130"><img alt="Node.js" src="https://cdn.simpleicons.org/nodedotjs" width="46" height="46"><br><sub><b>Node.js</b></sub></td><td align="center" width="130"><img alt="Python" src="https://cdn.simpleicons.org/python" width="46" height="46"><br><sub><b>Python</b></sub></td><td align="center" width="130"><img alt="Kotlin" src="https://cdn.simpleicons.org/kotlin" width="46" height="46"><br><sub><b>Kotlin</b></sub></td><td align="center" width="130"><img alt="Flutter" src="https://cdn.simpleicons.org/flutter" width="46" height="46"><br><sub><b>Flutter</b></sub></td><td align="center" width="130"><img alt="PHP" src="https://cdn.simpleicons.org/php" width="46" height="46"><br><sub><b>PHP</b></sub></td></tr>
-<tr><td align="center" width="130"><img alt="Java" src="https://cdn.simpleicons.org/openjdk" width="46" height="46"><br><sub><b>Java</b></sub></td><td align="center" width="130"><img alt="Firebase" src="https://cdn.simpleicons.org/firebase" width="46" height="46"><br><sub><b>Firebase</b></sub></td><td align="center" width="130"><img alt="Supabase" src="https://cdn.simpleicons.org/supabase" width="46" height="46"><br><sub><b>Supabase</b></sub></td><td align="center" width="130"><img alt="MongoDB" src="https://cdn.simpleicons.org/mongodb" width="46" height="46"><br><sub><b>MongoDB</b></sub></td><td align="center" width="130"><img alt="Figma" src="https://cdn.simpleicons.org/figma" width="46" height="46"><br><sub><b>Figma</b></sub></td><td align="center" width="130"><img alt="GitHub" src="https://cdn.simpleicons.org/github/black/white" width="46" height="46"><br><sub><b>GitHub</b></sub></td></tr>
-</table>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
-  <img alt="Pinned work" src="assets/projects-dark.svg" width="900">
-</picture>
-
-**[Razy-global](https://github.com/itsmerishisingh/Razy-global)** — RAZY studio website, live at [razy.isroot.in](https://razy.isroot.in) ·
-**[razy-portfolio](https://github.com/itsmerishisingh/razy-portfolio)** — developer portfolio ·
-**[PLAYIX](https://github.com/itsmerishisingh/PLAYIX)** — online gaming platform ·
-**[RAzy](https://github.com/itsmerishisingh/RAzy)** — 3D RAZY game
+**[razy.isroot.in](https://razy.isroot.in)** · [Instagram @razyofficiall](https://www.instagram.com/razyofficiall/) — DM **"BUILD"** to start
+Email: therazyofficial.workl@gmail.com
 
 ---
 
-Rishi Singh · **RAZY** by RISHII STUDIOS · Ranchi, Jharkhand, India
+## Featured work
 
-Full stack development, product design and creative coding — building and learning in public.
+- **[Razy-global](https://github.com/itsmerishisingh/Razy-global)** — RAZY global offer site: websites, apps & UI/UX, live at [razy.isroot.in](https://razy.isroot.in)
+- **[razy-portfolio](https://github.com/itsmerishisingh/razy-portfolio)** — Personal developer portfolio
+- **[PLAYIX](https://github.com/itsmerishisingh/PLAYIX)** — Online gaming platform
+- **[RAzy](https://github.com/itsmerishisingh/RAzy)** — 3D RAZY game (JavaScript)
 
-</div>
+## What I do
+
+**Websites**
+
+![HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Angular, Tailwind, Bootstrap, Three.js, WordPress](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,angular,tailwind,bootstrap,threejs,wordpress)
+
+HTML · CSS · JavaScript · TypeScript · React · Next.js · Vue · Angular · Tailwind · Bootstrap · GSAP · Three.js · WordPress · Shopify
+
+**Apps**
+
+![Kotlin, Flutter, React](https://skillicons.dev/icons?i=kotlin,flutter,react)
+
+Android/Kotlin · Flutter · React Native
+
+**Backend & data**
+
+![Node.js, Express, Python, Django, PHP, Laravel, Java, Firebase, Supabase, MongoDB, MySQL, PostgreSQL, SQLite](https://skillicons.dev/icons?i=nodejs,express,python,django,php,laravel,java,firebase,supabase,mongodb,mysql,postgres,sqlite)
+
+Node.js · Express · Python · Django · PHP · Laravel · Java · REST API · Firebase · Supabase · MongoDB · MySQL · PostgreSQL · SQLite
+
+**Design**
+
+![Figma, Photoshop, Illustrator](https://skillicons.dev/icons?i=figma,ps,ai)
+
+UI/UX design · Logo design · Branding · Figma · Canva · Photoshop · Illustrator
+
+**Tools**
+
+![Git, GitHub, VS Code, Android Studio, Postman, Vercel, Netlify, Docker](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman,vercel,netlify,docker)
+
+Git/GitHub · VS Code · Android Studio · Postman · Vercel · Netlify · Docker
+
+**Content**
+
+![Premiere Pro](https://skillicons.dev/icons?i=pr)
+
+Video editing · CapCut · Premiere Pro · SEO · Social media · AI tools
+
+---
+
+Building something? DM **"BUILD"** on [@razyofficiall](https://www.instagram.com/razyofficiall/) or visit [razy.isroot.in](https://razy.isroot.in).
