@@ -8,8 +8,6 @@
 
 **[razy.isroot.in](https://razy.isroot.in)** · [Instagram @razyofficiall](https://www.instagram.com/razyofficiall/) · [LinkedIn](https://www.linkedin.com/in/rishi-singh-ray)
 
-DM **"BUILD"** on Instagram to start a project.
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
@@ -25,7 +23,7 @@ DM **"BUILD"** on Instagram to start a project.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/now-light.svg">
-  <img alt="Currently at RAZY — building websites, apps and UI/UX, learning AI apps, open for new projects" src="assets/now-dark.svg" width="900">
+  <img alt="Currently — building RAZY, learning AI apps, focus on craft and code" src="assets/now-dark.svg" width="900">
 </picture>
 
 <picture>
@@ -40,15 +38,15 @@ DM **"BUILD"** on Instagram to start a project.
   <img alt="Pinned work" src="assets/projects-dark.svg" width="900">
 </picture>
 
-**[Razy-global](https://github.com/itsmerishisingh/Razy-global)** — RAZY offer site, live at [razy.isroot.in](https://razy.isroot.in) ·
+**[Razy-global](https://github.com/itsmerishisingh/Razy-global)** — RAZY studio website, live at [razy.isroot.in](https://razy.isroot.in) ·
 **[razy-portfolio](https://github.com/itsmerishisingh/razy-portfolio)** — developer portfolio ·
 **[PLAYIX](https://github.com/itsmerishisingh/PLAYIX)** — online gaming platform ·
 **[RAzy](https://github.com/itsmerishisingh/RAzy)** — 3D RAZY game
 
 ---
 
-Rishi Singh · **RAZY** by RISHII STUDIOS · Ranchi, Jharkhand, India · working remotely worldwide
+Rishi Singh · **RAZY** by RISHII STUDIOS · Ranchi, Jharkhand, India
 
-Websites, apps and UI/UX design for businesses and global audiences.
+Full stack development, product design and creative coding — building and learning in public.
 
 </div>
