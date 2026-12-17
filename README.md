@@ -1,32 +1,37 @@
-# Rishi Singh — RAZY
+# Rishi Singh
 
 **Full Stack Developer | Product & Brand Designer**
-RISHII STUDIOS · Patna, Bihar, India · Working remotely worldwide
 
-I build websites, apps and UI/UX design for clients and global audiences.
-Services start at ₹6,999 — final price is set based on the project's features and scope, quoted clearly before work begins.
+Ranchi, Jharkhand, India · Building **RAZY** under RISHII STUDIOS
 
-**[razy.isroot.in](https://razy.isroot.in)** · [Instagram @razyofficiall](https://www.instagram.com/razyofficiall/) — DM **"BUILD"** to start
-Email: therazyofficial.workl@gmail.com
+I design and build web and mobile products — clean interfaces, fast frontends and practical backends. My focus is product craft: thoughtful UI/UX, responsive design and code that stays simple to maintain.
+
+- 🔭 Currently building RAZY — websites, apps and UI/UX design
+- 🌱 Currently learning AI apps first, then ML
+- 🎯 Focus areas: React / Next.js frontends, Node.js APIs, Flutter & Android apps, brand and product design
+- 🌐 Portfolio: [razy.isroot.in](https://razy.isroot.in)
 
 ---
 
-## Featured work
+## Featured projects
 
-- **[Razy-global](https://github.com/itsmerishisingh/Razy-global)** — RAZY global offer site: websites, apps & UI/UX, live at [razy.isroot.in](https://razy.isroot.in)
+- **[Razy-global](https://github.com/itsmerishisingh/Razy-global)** — RAZY studio website, live at [razy.isroot.in](https://razy.isroot.in)
+- **[JAC Result Update](https://jacresultupdate.vercel.app)** — Result update web app for JAC students
 - **[razy-portfolio](https://github.com/itsmerishisingh/razy-portfolio)** — Personal developer portfolio
 - **[PLAYIX](https://github.com/itsmerishisingh/PLAYIX)** — Online gaming platform
 - **[RAzy](https://github.com/itsmerishisingh/RAzy)** — 3D RAZY game (JavaScript)
 
-## What I do
+---
 
-**Websites**
+## Tech stack
+
+**Frontend**
 
 ![HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Angular, Tailwind, Bootstrap, Three.js, WordPress](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,angular,tailwind,bootstrap,threejs,wordpress)
 
 HTML · CSS · JavaScript · TypeScript · React · Next.js · Vue · Angular · Tailwind · Bootstrap · GSAP · Three.js · WordPress · Shopify
 
-**Apps**
+**Mobile**
 
 ![Kotlin, Flutter, React](https://skillicons.dev/icons?i=kotlin,flutter,react)
 
@@ -50,12 +55,8 @@ UI/UX design · Logo design · Branding · Figma · Canva · Photoshop · Illust
 
 Git/GitHub · VS Code · Android Studio · Postman · Vercel · Netlify · Docker
 
-**Content**
-
-![Premiere Pro](https://skillicons.dev/icons?i=pr)
-
-Video editing · CapCut · Premiere Pro · SEO · Social media · AI tools
-
 ---
 
-Building something? DM **"BUILD"** on [@razyofficiall](https://www.instagram.com/razyofficiall/) or visit [razy.isroot.in](https://razy.isroot.in).
+## Connect
+
+[Website](https://razy.isroot.in) · [LinkedIn](https://www.linkedin.com/in/rishi-singh-ray) · [Instagram @razyofficiall](https://www.instagram.com/razyofficiall/) · therazyofficial.workl@gmail.com
