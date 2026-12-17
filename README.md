@@ -15,11 +15,13 @@ I design and build web and mobile products — clean interfaces, fast frontends 
 
 ## Featured projects
 
-- **[Razy-global](https://github.com/itsmerishisingh/Razy-global)** — RAZY studio website, live at [razy.isroot.in](https://razy.isroot.in)
-- **[JAC Result Update](https://jacresultupdate.vercel.app)** — Result update web app for JAC students
-- **[razy-portfolio](https://github.com/itsmerishisingh/razy-portfolio)** — Personal developer portfolio
-- **[PLAYIX](https://github.com/itsmerishisingh/PLAYIX)** — Online gaming platform
-- **[RAzy](https://github.com/itsmerishisingh/RAzy)** — 3D RAZY game (JavaScript)
+| Project | What it is | Stack |
+|---|---|---|
+| [Razy-global](https://github.com/itsmerishisingh/Razy-global) | RAZY studio website, live at [razy.isroot.in](https://razy.isroot.in) | HTML · CSS · JavaScript |
+| [JAC Result Update](https://jacresultupdate.vercel.app) | Result update web app for JAC students | Web app |
+| [razy-portfolio](https://github.com/itsmerishisingh/razy-portfolio) | Personal developer portfolio | HTML · CSS · JavaScript |
+| [PLAYIX](https://github.com/itsmerishisingh/PLAYIX) | Online gaming platform | Web |
+| [RAzy](https://github.com/itsmerishisingh/RAzy) | Universal game launcher with 3D arcade gameplay | JavaScript |
 
 ---
 
@@ -43,20 +45,16 @@ Android/Kotlin · Flutter · React Native
 
 Node.js · Express · Python · Django · PHP · Laravel · Java · REST API · Firebase · Supabase · MongoDB · MySQL · PostgreSQL · SQLite
 
-**Design**
+**Design & tools**
 
-![Figma, Photoshop, Illustrator](https://skillicons.dev/icons?i=figma,ps,ai)
+![Figma, Photoshop, Illustrator, Git, GitHub, VS Code, Android Studio, Docker](https://skillicons.dev/icons?i=figma,ps,ai,git,github,vscode,androidstudio,docker)
 
-UI/UX design · Logo design · Branding · Figma · Canva · Photoshop · Illustrator
-
-**Tools**
-
-![Git, GitHub, VS Code, Android Studio, Postman, Vercel, Netlify, Docker](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman,vercel,netlify,docker)
-
-Git/GitHub · VS Code · Android Studio · Postman · Vercel · Netlify · Docker
+UI/UX design · Logo design · Branding · Git/GitHub · VS Code · Android Studio · Postman · Docker · Vercel · Netlify
 
 ---
 
 ## Connect
 
-[Website](https://razy.isroot.in) · [LinkedIn](https://www.linkedin.com/in/rishi-singh-ray) · [Instagram @razyofficiall](https://www.instagram.com/razyofficiall/) · therazyofficial.workl@gmail.com
+- 🌐 Website: [razy.isroot.in](https://razy.isroot.in)
+- 💼 LinkedIn: [linkedin.com/in/rishi-singh-ray](https://www.linkedin.com/in/rishi-singh-ray)
+- 📸 Instagram: [@razyofficiall](https://www.instagram.com/razyofficiall)
