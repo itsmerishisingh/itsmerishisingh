@@ -1,61 +1,54 @@
-# Rishi Singh — RAZY
+<div align="center">
 
-**Full Stack Developer | Product & Brand Designer**
-RISHII STUDIOS · Patna, Bihar, India · Working remotely worldwide
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="Rishi Singh — RAZY · Full Stack Developer | Product & Brand Designer · Ranchi, Jharkhand, India" src="assets/hero-dark.svg" width="900">
+</picture>
 
-I build websites, apps and UI/UX design for clients and global audiences.
-Services start at ₹6,999 — final price is set based on the project's features and scope, quoted clearly before work begins.
+**[razy.isroot.in](https://razy.isroot.in)** · [Instagram @razyofficiall](https://www.instagram.com/razyofficiall/) · [LinkedIn](https://www.linkedin.com/in/rishi-singh-ray)
 
-**[razy.isroot.in](https://razy.isroot.in)** · [Instagram @razyofficiall](https://www.instagram.com/razyofficiall/) — DM **"BUILD"** to start
-Email: therazyofficial.workl@gmail.com
+DM **"BUILD"** on Instagram to start a project.
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
+  <img alt="About Rishi Singh — git log style" src="assets/about-dark.svg" width="900">
+</picture>
 
-## Featured work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img alt="Tech stack — web, apps, backend, design" src="assets/stack-dark.svg" width="900">
+</picture>
 
-- **[Razy-global](https://github.com/itsmerishisingh/Razy-global)** — RAZY global offer site: websites, apps & UI/UX, live at [razy.isroot.in](https://razy.isroot.in)
-- **[razy-portfolio](https://github.com/itsmerishisingh/razy-portfolio)** — Personal developer portfolio
-- **[PLAYIX](https://github.com/itsmerishisingh/PLAYIX)** — Online gaming platform
-- **[RAzy](https://github.com/itsmerishisingh/RAzy)** — 3D RAZY game (JavaScript)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+  <img alt="Proof — PageSpeed 100/100, 17+ projects, 17 public repositories" src="assets/stats-dark.svg" width="900">
+</picture>
 
-## What I do
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
+  <img alt="Languages across public repositories" src="assets/languages-dark.svg" width="900">
+</picture>
 
-**Websites**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
+  <img alt="Pinned work" src="assets/projects-dark.svg" width="900">
+</picture>
 
-![HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Angular, Tailwind, Bootstrap, Three.js, WordPress](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,angular,tailwind,bootstrap,threejs,wordpress)
-
-HTML · CSS · JavaScript · TypeScript · React · Next.js · Vue · Angular · Tailwind · Bootstrap · GSAP · Three.js · WordPress · Shopify
-
-**Apps**
-
-![Kotlin, Flutter, React](https://skillicons.dev/icons?i=kotlin,flutter,react)
-
-Android/Kotlin · Flutter · React Native
-
-**Backend & data**
-
-![Node.js, Express, Python, Django, PHP, Laravel, Java, Firebase, Supabase, MongoDB, MySQL, PostgreSQL, SQLite](https://skillicons.dev/icons?i=nodejs,express,python,django,php,laravel,java,firebase,supabase,mongodb,mysql,postgres,sqlite)
-
-Node.js · Express · Python · Django · PHP · Laravel · Java · REST API · Firebase · Supabase · MongoDB · MySQL · PostgreSQL · SQLite
-
-**Design**
-
-![Figma, Photoshop, Illustrator](https://skillicons.dev/icons?i=figma,ps,ai)
-
-UI/UX design · Logo design · Branding · Figma · Canva · Photoshop · Illustrator
-
-**Tools**
-
-![Git, GitHub, VS Code, Android Studio, Postman, Vercel, Netlify, Docker](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman,vercel,netlify,docker)
-
-Git/GitHub · VS Code · Android Studio · Postman · Vercel · Netlify · Docker
-
-**Content**
-
-![Premiere Pro](https://skillicons.dev/icons?i=pr)
-
-Video editing · CapCut · Premiere Pro · SEO · Social media · AI tools
+**[Razy-global](https://github.com/itsmerishisingh/Razy-global)** — RAZY offer site, live at [razy.isroot.in](https://razy.isroot.in) ·
+**[razy-portfolio](https://github.com/itsmerishisingh/razy-portfolio)** — developer portfolio ·
+**[PLAYIX](https://github.com/itsmerishisingh/PLAYIX)** — online gaming platform ·
+**[RAzy](https://github.com/itsmerishisingh/RAzy)** — 3D RAZY game
 
 ---
 
-Building something? DM **"BUILD"** on [@razyofficiall](https://www.instagram.com/razyofficiall/) or visit [razy.isroot.in](https://razy.isroot.in).
+Rishi Singh · **RAZY** by RISHII STUDIOS · Ranchi, Jharkhand, India · working remotely worldwide
+
+Websites, apps and UI/UX design for businesses and global audiences.
+
+</div>
