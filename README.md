@@ -23,9 +23,9 @@ DM **"BUILD"** on Instagram to start a project.
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-  <img alt="Proof — PageSpeed 100/100, 17+ projects, 17 public repositories" src="assets/stats-dark.svg" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/now-light.svg">
+  <img alt="Currently at RAZY — building websites, apps and UI/UX, learning AI apps, open for new projects" src="assets/now-dark.svg" width="900">
 </picture>
 
 <picture>
